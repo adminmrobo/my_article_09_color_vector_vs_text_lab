@@ -1,5 +1,7 @@
 # 색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이
 
+![자료실 문을 열고 손님을 맞이하는 연구실 식구들](img/cover.webp)
+
 [my_article_09_color_vector_vs_text](https://github.com/adminmrobo/my_article_09_color_vector_vs_text) 저장소를 처음 보는 사람에게 소개하는 연구실 해설 페이지입니다. 논문 요약이 아니라, 공개한 그림과 기록을 직접 눌러 보며 둘러보는 안내입니다.
 
 **바로 보기:** https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/
@@ -38,7 +40,8 @@
 | `index.html`, `app.js` | 해설 페이지. 내려받아 `index.html`을 열어도 동작합니다 |
 | `img/o` | 원본 196장(줄인 크기, GPT-6.2 Sol로 제작) |
 | `img/r` | 여섯 조건 결과 그림(줄인 크기, Qwen-Image-2.1로 로컬 생성)과 비교용 원본 |
-| `img/c` | 등장인물 |
+| `img/cover.webp`, `img/house.webp`, `img/k` | 치비풍 표지와 등장인물(GPT로 제작) |
+| `img/c` | 대화에 쓰는 표정 그림 |
 
 ## 이용 조건
 
