@@ -47,7 +47,7 @@
    }
   },
   {
-   "id": "lab:concept/image-prompt",
+   "id": "lab:concept/prompt",
    "type": "Concept",
    "label": {
     "ko": "프롬프트",
@@ -246,7 +246,7 @@
    }
   },
   {
-   "id": "lab:concept/generation-seed",
+   "id": "lab:concept/seed",
    "type": "Concept",
    "label": {
     "ko": "시드",
@@ -445,11 +445,11 @@
    }
   },
   {
-   "id": "lab:concept/confidence-interval-95",
+   "id": "lab:concept/confidence-interval",
    "type": "Concept",
    "label": {
-    "ko": "95% 구간",
-    "en": "95% interval"
+    "ko": "신뢰구간",
+    "en": "Confidence interval"
    },
    "page": "article-09_color-vector-vs-text",
    "anchor": "#s6",
@@ -463,7 +463,7 @@
    ],
    "match": [],
    "definition": {
-    "ko": "장면을 바꿔 뽑으면 평균이 움직이는 범위"
+    "ko": "장면을 바꿔 뽑으면 평균이 움직이는 범위. 이 페이지에서는 95% 구간"
    }
   },
   {
@@ -806,7 +806,7 @@
    "match": []
   },
   {
-   "id": "lab:simulation/research-flowchart",
+   "id": "lab:sim/research-flowchart",
    "type": "Simulation",
    "label": {
     "ko": "움직이는 연구 과정 순서도",
@@ -825,7 +825,7 @@
    "match": []
   },
   {
-   "id": "lab:simulation/two-dot-distance",
+   "id": "lab:sim/two-dot-distance",
    "type": "Simulation",
    "label": {
     "ko": "점 두 개로 보는 거리 계산",
@@ -844,7 +844,7 @@
    "match": []
   },
   {
-   "id": "lab:simulation/change-vs-closeness-plot",
+   "id": "lab:sim/change-vs-closeness-plot",
    "type": "Simulation",
    "label": {
     "ko": "바뀐 양과 가까워진 정도 그래프",
@@ -863,7 +863,7 @@
    "match": []
   },
   {
-   "id": "lab:simulation/six-condition-viewer",
+   "id": "lab:sim/six-condition-viewer",
    "type": "Simulation",
    "label": {
     "ko": "여섯 조건 결과 비교",
@@ -882,7 +882,7 @@
    "match": []
   },
   {
-   "id": "lab:simulation/color-name-game",
+   "id": "lab:sim/color-name-game",
    "type": "Simulation",
    "label": {
     "ko": "색 이름 맞히기",
@@ -1031,7 +1031,7 @@
    "confidence": "high"
   },
   {
-   "s": "lab:concept/image-prompt",
+   "s": "lab:concept/prompt",
    "p": "lab:broader",
    "o": "lab:topic/prompt-for-images",
    "anchor": "#start",
@@ -1101,7 +1101,7 @@
    "confidence": "high"
   },
   {
-   "s": "lab:concept/generation-seed",
+   "s": "lab:concept/seed",
    "p": "lab:broader",
    "o": "lab:topic/sampling-generation",
    "anchor": "#start",
@@ -1164,14 +1164,14 @@
    "confidence": "high"
   },
   {
-   "s": "lab:concept/confidence-interval-95",
+   "s": "lab:concept/confidence-interval",
    "p": "lab:broader",
    "o": "lab:topic/ci-interpretation",
    "anchor": "#s6",
    "confidence": "high"
   },
   {
-   "s": "lab:concept/confidence-interval-95",
+   "s": "lab:concept/confidence-interval",
    "p": "lab:broader",
    "o": "lab:topic/bootstrap",
    "anchor": "#s6",
@@ -1234,7 +1234,7 @@
    "confidence": "high"
   },
   {
-   "s": "lab:concept/image-prompt",
+   "s": "lab:concept/prompt",
    "p": "lab:prerequisiteOf",
    "o": "lab:method/color-name-prompting",
    "anchor": "#start",
@@ -1290,7 +1290,7 @@
    "confidence": "high"
   },
   {
-   "s": "lab:concept/generation-seed",
+   "s": "lab:concept/seed",
    "p": "lab:partOf",
    "o": "lab:concept/six-conditions",
    "anchor": "#start",
@@ -1376,7 +1376,7 @@
   {
    "s": "lab:metric/wasserstein-2-distance",
    "p": "lab:prerequisiteOf",
-   "o": "lab:concept/confidence-interval-95",
+   "o": "lab:concept/confidence-interval",
    "anchor": "#s5",
    "confidence": "high"
   },
@@ -1453,7 +1453,7 @@
   {
    "s": "lab:claim/regenerated-19-identical",
    "p": "lab:supports",
-   "o": "lab:concept/generation-seed",
+   "o": "lab:concept/seed",
    "anchor": "#flow",
    "confidence": "high"
   },
@@ -1523,42 +1523,42 @@
   {
    "s": "lab:concept/six-conditions",
    "p": "lab:demonstratedBy",
-   "o": "lab:simulation/six-condition-viewer",
+   "o": "lab:sim/six-condition-viewer",
    "anchor": "#s4",
    "confidence": "high"
   },
   {
    "s": "lab:concept/preset-hypothesis",
    "p": "lab:demonstratedBy",
-   "o": "lab:simulation/research-flowchart",
+   "o": "lab:sim/research-flowchart",
    "anchor": "#flow",
    "confidence": "high"
   },
   {
    "s": "lab:method/pilot-experiment",
    "p": "lab:demonstratedBy",
-   "o": "lab:simulation/research-flowchart",
+   "o": "lab:sim/research-flowchart",
    "anchor": "#flow",
    "confidence": "high"
   },
   {
    "s": "lab:metric/wasserstein-2-distance",
    "p": "lab:demonstratedBy",
-   "o": "lab:simulation/two-dot-distance",
+   "o": "lab:sim/two-dot-distance",
    "anchor": "#s5",
    "confidence": "high"
   },
   {
    "s": "lab:metric/amount-of-change",
    "p": "lab:demonstratedBy",
-   "o": "lab:simulation/change-vs-closeness-plot",
+   "o": "lab:sim/change-vs-closeness-plot",
    "anchor": "#s6",
    "confidence": "high"
   },
   {
    "s": "lab:limitation/same-name-different-color",
    "p": "lab:demonstratedBy",
-   "o": "lab:simulation/color-name-game",
+   "o": "lab:sim/color-name-game",
    "anchor": "#s1",
    "confidence": "high"
   },
