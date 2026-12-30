@@ -1,0 +1,40 @@
+{
+ "title": "색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이",
+ "number": "09",
+ "series": "논문 해설 연구실",
+ "date": "2026-12-31",
+ "version": "1.1",
+ "language": "ko",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/color-name-prompting",
+  "lab:method/color-vector-prompting",
+  "lab:metric/wasserstein-2-distance",
+  "lab:metric/amount-of-change",
+  "lab:concept/open-research-repository"
+ ],
+ "basedOn": [
+  "ahn2026effects"
+ ],
+ "educationalLevel": "입문",
+ "domain": [
+  "genai",
+  "stats"
+ ],
+ "license": "CC BY-NC 4.0",
+ "url": "https://adminmrobo.github.io/my_article_09_color_vector_vs_text_lab/",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 색을 말로 적을까, 숫자로 적을까 — 연구 저장소 집들이, v1.1."
+}

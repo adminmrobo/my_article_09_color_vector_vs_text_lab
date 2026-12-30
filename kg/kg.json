@@ -1,0 +1,1587 @@
+{
+ "version": "1.0",
+ "page": "article-09_color-vector-vs-text",
+ "nodes": [
+  {
+   "id": "lab:concept/open-research-repository",
+   "type": "Concept",
+   "label": {
+    "ko": "공개 연구 저장소",
+    "en": "Open research repository"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "systems",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "그림, 글, 코드, 점수를 한곳에 모아 누구나 확인할 수 있게 공개한 폴더"
+   }
+  },
+  {
+   "id": "lab:concept/doi",
+   "type": "Term",
+   "label": {
+    "ko": "DOI",
+    "en": "Digital object identifier"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#start",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "systems",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "자료에 붙는 바뀌지 않는 주소"
+   }
+  },
+  {
+   "id": "lab:concept/image-prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "Prompt"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#start",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "AI에게 넣는 지시 글"
+   }
+  },
+  {
+   "id": "lab:method/color-name-prompting",
+   "type": "Method",
+   "label": {
+    "ko": "색 이름으로 적기(텍스트)",
+    "en": "Writing colors as names (text)"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "색을 색 이름과 정도를 나타내는 말로 적는 방식"
+   }
+  },
+  {
+   "id": "lab:method/color-vector-prompting",
+   "type": "Method",
+   "label": {
+    "ko": "색 코드로 적기(색상 벡터)",
+    "en": "Writing colors as codes (color vector)"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "색 코드와 면적 비율 등을 숫자로 늘어놓아 적는 방식"
+   }
+  },
+  {
+   "id": "lab:concept/hex-color-code",
+   "type": "Concept",
+   "label": {
+    "ko": "색 코드",
+    "en": "Hex color code"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#start",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "data-to-numbers",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "빨강, 초록, 파랑의 양을 여섯 글자로 적어 화면의 색 하나를 가리키는 표기"
+   }
+  },
+  {
+   "id": "lab:method/palette-extraction",
+   "type": "Method",
+   "label": {
+    "ko": "원본에서 색 뽑기",
+    "en": "Palette extraction"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "data-to-numbers",
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "그림의 색을 16묶음으로 나눈 뒤 면적이 넓은 다섯 색을 고르는 방법"
+   }
+  },
+  {
+   "id": "lab:concept/color-composition",
+   "type": "Concept",
+   "label": {
+    "ko": "그림 전체의 색 구성",
+    "en": "Color composition of an image"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#why",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "image-generation",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "한 그림에 어떤 색이 얼마만 한 넓이로 들어 있는지"
+   }
+  },
+  {
+   "id": "lab:method/pose-stick-figure",
+   "type": "Method",
+   "label": {
+    "ko": "막대 인형으로 자세 전달하기",
+    "en": "Pose guide with a stick figure"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "image-generation",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "원본의 관절 위치를 막대 인형으로 그려 모델에 함께 넣는 방법"
+   }
+  },
+  {
+   "id": "lab:method/local-model-reading",
+   "type": "Method",
+   "label": {
+    "ko": "로컬 모델로 원본 판독하기",
+    "en": "Reading originals with a local model"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "multimodal",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "옷, 배경, 표정 등을 내 컴퓨터의 시각-언어 모델이 글로 옮기는 방법"
+   }
+  },
+  {
+   "id": "lab:method/qwen-image-2-1-local",
+   "type": "Method",
+   "label": {
+    "ko": "Qwen-Image-2.1 로컬 생성",
+    "en": "Local generation with Qwen-Image-2.1"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "image-generation",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "연구자의 컴퓨터에서 글을 넣어 그림을 만든 이미지 생성 모델"
+   }
+  },
+  {
+   "id": "lab:concept/generation-seed",
+   "type": "Concept",
+   "label": {
+    "ko": "시드",
+    "en": "Seed"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#start",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "그림이 출발하는 무작위 무늬를 정하는 번호. 같은 번호면 같은 출발"
+   }
+  },
+  {
+   "id": "lab:concept/six-conditions",
+   "type": "Concept",
+   "label": {
+    "ko": "여섯 조건 비교",
+    "en": "Six-condition design"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "design",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "색 정보 세 가지와 색 낱말 유무 두 가지를 모두 짝지은 비교 방식"
+   }
+  },
+  {
+   "id": "lab:concept/preset-hypothesis",
+   "type": "Concept",
+   "label": {
+    "ko": "미리 정한 가설",
+    "en": "Hypotheses fixed before measurement"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "testing",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "측정하기 전에 확인할 내용을 정해 둔 가설"
+   }
+  },
+  {
+   "id": "lab:method/pilot-experiment",
+   "type": "Method",
+   "label": {
+    "ko": "예비 실험",
+    "en": "Pilot experiment"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "design",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "본 실험 전에 원본 여덟 장으로 모델이 색 지시를 따르는지 확인한 시험"
+   }
+  },
+  {
+   "id": "lab:metric/wasserstein-2-distance",
+   "type": "Metric",
+   "label": {
+    "ko": "2-바서슈타인 거리",
+    "en": "2-Wasserstein distance"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "두 그림의 색을 가장 적게 움직이도록 짝지었을 때의 차이를 제곱해 평균 내고 제곱근을 씌운 값"
+   }
+  },
+  {
+   "id": "lab:concept/optimal-matching",
+   "type": "Concept",
+   "label": {
+    "ko": "가장 적게 움직이는 짝짓기",
+    "en": "Optimal matching"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s5",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "family": "optimization-theory",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "두 그림의 점을 짝지을 때 전체 차이가 가장 작아지는 짝"
+   }
+  },
+  {
+   "id": "lab:metric/histogram-intersection",
+   "type": "Metric",
+   "label": {
+    "ko": "색이 겹치는 비율",
+    "en": "Histogram intersection"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "두 그림의 색이 서로 겹치는 비율. 클수록 비슷함"
+   }
+  },
+  {
+   "id": "lab:metric/person-area-color-difference",
+   "type": "Metric",
+   "label": {
+    "ko": "인물 부분의 색 차이",
+    "en": "Color difference of the person area"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "인물이 있는 부분만 떼어 평균 색을 비교한 값"
+   }
+  },
+  {
+   "id": "lab:metric/amount-of-change",
+   "type": "Metric",
+   "label": {
+    "ko": "그림이 바뀐 양",
+    "en": "Amount of change"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s6",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "색 정보를 넣기 전과 넣은 뒤의 그림 사이의 거리"
+   }
+  },
+  {
+   "id": "lab:concept/confidence-interval-95",
+   "type": "Concept",
+   "label": {
+    "ko": "95% 구간",
+    "en": "95% interval"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s6",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "intervals",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "장면을 바꿔 뽑으면 평균이 움직이는 범위"
+   }
+  },
+  {
+   "id": "lab:dataset/originals-196",
+   "type": "Dataset",
+   "label": {
+    "ko": "원본 196장",
+    "en": "196 original images"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "image-generation",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "49장면을 네 사람으로 그린, 비교의 기준이 되는 그림"
+   }
+  },
+  {
+   "id": "lab:dataset/generation-records-1176",
+   "type": "Dataset",
+   "label": {
+    "ko": "생성 기록 1,176건",
+    "en": "1,176 generation records"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "image-generation",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "그림마다 넣은 글, 시드, 점수를 적은 기록"
+   }
+  },
+  {
+   "id": "lab:limitation/same-name-different-color",
+   "type": "Limitation",
+   "label": {
+    "ko": "이름은 같은데 색이 다름",
+    "en": "One name, different colors"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "서로 다른 색이 같은 이름을 받아 말만으로는 구별되지 않는 문제"
+   }
+  },
+  {
+   "id": "lab:limitation/code-not-understood",
+   "type": "Limitation",
+   "label": {
+    "ko": "색 코드를 알아듣는다는 보장이 없음",
+    "en": "No guarantee that a model reads color codes"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#why",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "정확하게 적어도 모델이 뜻을 읽지 못할 수 있는 문제"
+   }
+  },
+  {
+   "id": "lab:limitation/position-not-measured",
+   "type": "Limitation",
+   "label": {
+    "ko": "색의 위치는 보지 않음",
+    "en": "Color position is ignored"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "색의 분포만 비교해서 색이 그림의 어디에 있는지는 알 수 없는 한계"
+   }
+  },
+  {
+   "id": "lab:limitation/one-model-one-seed",
+   "type": "Limitation",
+   "label": {
+    "ko": "모델 하나, 원본마다 시드 하나",
+    "en": "One model and one seed per original"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s6",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "systems",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "다른 모델과 시드에서도 같은 결과가 나오는지 확인하지 않은 한계"
+   }
+  },
+  {
+   "id": "lab:limitation/post-hoc-analysis",
+   "type": "Limitation",
+   "label": {
+    "ko": "결과를 본 뒤 더한 분석",
+    "en": "Analysis added after seeing results"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s6",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "testing",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "처음 결과를 본 뒤 추가해서 새 자료로 다시 확인해야 하는 분석"
+   }
+  },
+  {
+   "id": "lab:concept/noncommercial-image-license",
+   "type": "Concept",
+   "label": {
+    "ko": "비상업 이용 조건(CC BY-NC 4.0)",
+    "en": "Non-commercial license (CC BY-NC 4.0)"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s8",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "risks",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "출처를 밝히면 돈을 버는 일이 아닌 곳에 쓸 수 있다는 조건"
+   }
+  },
+  {
+   "id": "lab:claim/more-change-is-not-closer",
+   "type": "Claim",
+   "label": {
+    "ko": "텍스트는 그림을 1.89배 더 많이 바꿨지만 그만큼 원본에 가까워지지는 않았다",
+    "en": "Text changed images 1.89 times more but did not bring them correspondingly closer"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#duel",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "ahn2026effects",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/same-name-in-105-images",
+   "type": "Claim",
+   "label": {
+    "ko": "원본 196장 가운데 105장에서 서로 다른 색이 같은 이름을 받았다",
+    "en": "In 105 of 196 originals, different colors received the same name"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "ahn2026effects",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/regenerated-19-identical",
+   "type": "Claim",
+   "label": {
+    "ko": "같은 컴퓨터에서 다시 만든 19장이 화소까지 같았다",
+    "en": "Nineteen images regenerated on the same computer matched pixel for pixel"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "systems",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "ahn2026effects",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/color-with-object-closer",
+   "type": "Claim",
+   "label": {
+    "ko": "색을 물건과 함께 적은 쪽이 색 목록만 준 쪽보다 주된 거리에서 원본에 가까웠다(탐색 결과)",
+    "en": "Naming a color with its object came closer than a color list on the primary distance (exploratory)"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#outro",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "ahn2026effects",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/numeric-colors-hard",
+   "type": "Claim",
+   "label": {
+    "ko": "한 평가에서 숫자로 적은 색은 아홉 모델 가운데 여섯이 10%도 맞히지 못했다",
+    "en": "In one benchmark, six of nine models were below 10% accuracy for numerically specified colors"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#why",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "source": [
+    {
+     "ref": "butt2025gencolorbench",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:question/which-form-is-better",
+   "type": "Question",
+   "label": {
+    "ko": "색은 어떤 방식으로 적는 것이 더 나을까?",
+    "en": "Which way of writing colors works better?"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s8",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:question/other-models-and-seeds",
+   "type": "Question",
+   "label": {
+    "ko": "다른 모델과 시드에서도 같은 결과가 나올까?",
+    "en": "Do the results hold for other models and seeds?"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s6",
+   "level": 3,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "family": "systems",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/research-flowchart",
+   "type": "Simulation",
+   "label": {
+    "ko": "움직이는 연구 과정 순서도",
+    "en": "Animated research flowchart"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#flow",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "systems",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/two-dot-distance",
+   "type": "Simulation",
+   "label": {
+    "ko": "점 두 개로 보는 거리 계산",
+    "en": "Distance with two dots"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/change-vs-closeness-plot",
+   "type": "Simulation",
+   "label": {
+    "ko": "바뀐 양과 가까워진 정도 그래프",
+    "en": "Change versus closeness plot"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s6",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/six-condition-viewer",
+   "type": "Simulation",
+   "label": {
+    "ko": "여섯 조건 결과 비교",
+    "en": "Six-condition viewer"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "image-generation",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:simulation/color-name-game",
+   "type": "Simulation",
+   "label": {
+    "ko": "색 이름 맞히기",
+    "en": "Color-name game"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "creative-workflow",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/a09-s2-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "AI에게 넣은 글은 어느 파일에 있을까?",
+    "en": "Which file holds the prompts?"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "systems",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/a09-s7-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "AI 요약에서 틀린 문장 두 개 찾기",
+    "en": "Find two wrong sentences in an AI summary"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s7",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:quiz/a09-s8-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "이 저장소를 보고 말할 수 있는 것은?",
+    "en": "What can we conclude from this repository?"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#s8",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:work/ahn2026effects",
+   "type": "Work",
+   "label": {
+    "ko": "Ahn (2026) Zenodo",
+    "en": "Effects of Color Representation on Reproducing Original Images in Local Image Generation: A Comparison of Color Vectors and Text"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:work/butt2025gencolorbench",
+   "type": "Work",
+   "label": {
+    "ko": "Butt 외 (2025) arXiv",
+    "en": "GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:work/lobashev2025color",
+   "type": "Work",
+   "label": {
+    "ko": "Lobashev 외 (2025) arXiv",
+    "en": "Color Conditional Generation with Sliced Wasserstein Guidance"
+   },
+   "page": "article-09_color-vector-vs-text",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "foundations",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/open-research-repository",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/doi",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/image-prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompt-for-images",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/color-name-prompting",
+   "p": "lab:broader",
+   "o": "lab:topic/prompt-for-images",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/color-vector-prompting",
+   "p": "lab:broader",
+   "o": "lab:topic/prompt-for-images",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/hex-color-code",
+   "p": "lab:broader",
+   "o": "lab:topic/image-as-array",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/palette-extraction",
+   "p": "lab:broader",
+   "o": "lab:topic/image-as-array",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/palette-extraction",
+   "p": "lab:broader",
+   "o": "lab:topic/cluster-analysis",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/color-composition",
+   "p": "lab:broader",
+   "o": "lab:topic/style-consistency",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pose-stick-figure",
+   "p": "lab:broader",
+   "o": "lab:topic/conditioning-guidance",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/local-model-reading",
+   "p": "lab:broader",
+   "o": "lab:topic/vision-language",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/qwen-image-2-1-local",
+   "p": "lab:broader",
+   "o": "lab:topic/text-to-image",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/generation-seed",
+   "p": "lab:broader",
+   "o": "lab:topic/sampling-generation",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/six-conditions",
+   "p": "lab:broader",
+   "o": "lab:topic/factorial-design",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/preset-hypothesis",
+   "p": "lab:broader",
+   "o": "lab:topic/null-alternative",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pilot-experiment",
+   "p": "lab:broader",
+   "o": "lab:topic/factorial-design",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/wasserstein-2-distance",
+   "p": "lab:broader",
+   "o": "lab:topic/generative-evaluation",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/optimal-matching",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-programming",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/histogram-intersection",
+   "p": "lab:broader",
+   "o": "lab:topic/generative-evaluation",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/person-area-color-difference",
+   "p": "lab:broader",
+   "o": "lab:topic/generative-evaluation",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/amount-of-change",
+   "p": "lab:broader",
+   "o": "lab:topic/generative-evaluation",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/confidence-interval-95",
+   "p": "lab:broader",
+   "o": "lab:topic/ci-interpretation",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/confidence-interval-95",
+   "p": "lab:broader",
+   "o": "lab:topic/bootstrap",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/same-name-different-color",
+   "p": "lab:broader",
+   "o": "lab:topic/prompt-for-images",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/code-not-understood",
+   "p": "lab:broader",
+   "o": "lab:topic/prompt-for-images",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/position-not-measured",
+   "p": "lab:broader",
+   "o": "lab:topic/generative-evaluation",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/one-model-one-seed",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/post-hoc-analysis",
+   "p": "lab:broader",
+   "o": "lab:topic/multiple-comparisons",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/noncommercial-image-license",
+   "p": "lab:broader",
+   "o": "lab:topic/copyright-generative",
+   "anchor": "#s8",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/palette-extraction",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/color-name-prompting",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/palette-extraction",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/color-vector-prompting",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/image-prompt",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/color-name-prompting",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/hex-color-code",
+   "p": "lab:partOf",
+   "o": "lab:method/color-vector-prompting",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/color-name-prompting",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/color-vector-prompting",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/color-name-prompting",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/same-name-different-color",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/color-vector-prompting",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/code-not-understood",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/same-name-different-color",
+   "p": "lab:addressedBy",
+   "o": "lab:method/color-vector-prompting",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/color-name-prompting",
+   "p": "lab:partOf",
+   "o": "lab:concept/six-conditions",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/color-vector-prompting",
+   "p": "lab:partOf",
+   "o": "lab:concept/six-conditions",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/generation-seed",
+   "p": "lab:partOf",
+   "o": "lab:concept/six-conditions",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pose-stick-figure",
+   "p": "lab:partOf",
+   "o": "lab:method/qwen-image-2-1-local",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/local-model-reading",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/qwen-image-2-1-local",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pilot-experiment",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/six-conditions",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/preset-hypothesis",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/six-conditions",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/qwen-image-2-1-local",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/wasserstein-2-distance",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/qwen-image-2-1-local",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/histogram-intersection",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/qwen-image-2-1-local",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/person-area-color-difference",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/qwen-image-2-1-local",
+   "p": "lab:evaluatedOn",
+   "o": "lab:dataset/originals-196",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/optimal-matching",
+   "p": "lab:partOf",
+   "o": "lab:metric/wasserstein-2-distance",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/wasserstein-2-distance",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/position-not-measured",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/wasserstein-2-distance",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:metric/amount-of-change",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/wasserstein-2-distance",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/confidence-interval-95",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/wasserstein-2-distance",
+   "p": "lab:assertedIn",
+   "o": "lab:work/lobashev2025color",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/color-composition",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/wasserstein-2-distance",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:dataset/originals-196",
+   "p": "lab:partOf",
+   "o": "lab:concept/open-research-repository",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:dataset/generation-records-1176",
+   "p": "lab:partOf",
+   "o": "lab:concept/open-research-repository",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/open-research-repository",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/doi",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/open-research-repository",
+   "p": "lab:governedBy",
+   "o": "lab:concept/noncommercial-image-license",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/six-conditions",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/one-model-one-seed",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/amount-of-change",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/post-hoc-analysis",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/more-change-is-not-closer",
+   "p": "lab:supports",
+   "o": "lab:metric/amount-of-change",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/same-name-in-105-images",
+   "p": "lab:supports",
+   "o": "lab:limitation/same-name-different-color",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/regenerated-19-identical",
+   "p": "lab:supports",
+   "o": "lab:concept/generation-seed",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/color-with-object-closer",
+   "p": "lab:supports",
+   "o": "lab:method/color-name-prompting",
+   "anchor": "#outro",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/numeric-colors-hard",
+   "p": "lab:supports",
+   "o": "lab:limitation/code-not-understood",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/more-change-is-not-closer",
+   "p": "lab:assertedIn",
+   "o": "lab:work/ahn2026effects",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/same-name-in-105-images",
+   "p": "lab:assertedIn",
+   "o": "lab:work/ahn2026effects",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/regenerated-19-identical",
+   "p": "lab:assertedIn",
+   "o": "lab:work/ahn2026effects",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/color-with-object-closer",
+   "p": "lab:assertedIn",
+   "o": "lab:work/ahn2026effects",
+   "anchor": "#outro",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/numeric-colors-hard",
+   "p": "lab:assertedIn",
+   "o": "lab:work/butt2025gencolorbench",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/more-change-is-not-closer",
+   "p": "lab:raises",
+   "o": "lab:question/which-form-is-better",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/one-model-one-seed",
+   "p": "lab:raises",
+   "o": "lab:question/other-models-and-seeds",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/six-conditions",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/six-condition-viewer",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/preset-hypothesis",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/research-flowchart",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pilot-experiment",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/research-flowchart",
+   "anchor": "#flow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/wasserstein-2-distance",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/two-dot-distance",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:metric/amount-of-change",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/change-vs-closeness-plot",
+   "anchor": "#s6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/same-name-different-color",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/color-name-game",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/a09-s2-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/open-research-repository",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/a09-s7-1",
+   "p": "lab:assesses",
+   "o": "lab:metric/amount-of-change",
+   "anchor": "#s7",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/a09-s8-1",
+   "p": "lab:assesses",
+   "o": "lab:metric/amount-of-change",
+   "anchor": "#s8",
+   "confidence": "high"
+  }
+ ]
+}

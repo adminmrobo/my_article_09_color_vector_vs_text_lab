@@ -1,0 +1,141 @@
+[
+ {
+  "id": "ahn2026effects",
+  "type": "article",
+  "title": "Effects of Color Representation on Reproducing Original Images in Local Image Generation: A Comparison of Color Vectors and Text",
+  "author": [
+   {
+    "family": "Ahn",
+    "given": "Sangsun"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "Zenodo",
+  "DOI": "10.5281/zenodo.25792015",
+  "URL": "https://doi.org/10.5281/zenodo.25792015",
+  "lab": {
+   "work": "lab:work/ahn2026effects",
+   "role": "primary",
+   "supports": [
+    "lab:claim/more-change-is-not-closer",
+    "lab:claim/same-name-in-105-images",
+    "lab:claim/regenerated-19-identical",
+    "lab:claim/color-with-object-closer"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "doi": true
+   },
+   "checkedBy": "페이지 참고 자료 목록에서 옮김. DOI는 DataCite 등록 기록으로 확인(2026-12-30)",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "butt2025gencolorbench",
+  "type": "article",
+  "title": "GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models",
+  "author": [
+   {
+    "family": "Butt",
+    "given": "M. A."
+   },
+   {
+    "family": "Gomez-Villa",
+    "given": "A."
+   },
+   {
+    "family": "Wu",
+    "given": "T."
+   },
+   {
+    "family": "Vazquez-Corral",
+    "given": "J."
+   },
+   {
+    "family": "van de Weijer",
+    "given": "J."
+   },
+   {
+    "family": "Wang",
+    "given": "K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "arXiv",
+  "URL": "https://arxiv.org/abs/2510.20586",
+  "lab": {
+   "work": "lab:work/butt2025gencolorbench",
+   "role": "background",
+   "supports": [
+    "lab:claim/numeric-colors-hard"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true
+   },
+   "checkedBy": "페이지 참고 자료 목록에서 옮김",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "lobashev2025color",
+  "type": "article",
+  "title": "Color Conditional Generation with Sliced Wasserstein Guidance",
+  "author": [
+   {
+    "family": "Lobashev",
+    "given": "A."
+   },
+   {
+    "family": "Larchenko",
+    "given": "M."
+   },
+   {
+    "family": "Guskov",
+    "given": "D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "arXiv",
+  "URL": "https://arxiv.org/abs/2503.19034",
+  "lab": {
+   "work": "lab:work/lobashev2025color",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true
+   },
+   "checkedBy": "페이지 참고 자료 목록에서 옮김",
+   "checkedSource": "page"
+  }
+ }
+]
